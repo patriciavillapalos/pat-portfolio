@@ -266,3 +266,14 @@
     aspect-ratio: 3 / 4;
   }
 }
+/* Best in Food Awards — Seeking the Spanish Sunshine */
+.card--seeking .seeking-awards {
+  display: block;
+  width: 42%;
+  height: auto;
+  align-self: flex-start;
+  margin-left: 2px;
+  margin-bottom: 10px;
+  pointer-events: none;
+}
+
