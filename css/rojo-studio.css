@@ -1,0 +1,102 @@
+/* ROJO STUDIO — Identity system V01 */
+/* Project-only styles. Font files are for local review until web-use rights are confirmed. */
+@font-face {
+  font-family: 'RB Rublena';
+  src: url('../04-projects/03-rojo-studio/branding/fonts/KTFRublena-Solid.ttf') format('truetype');
+  font-weight: 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'RB Merriweather';
+  src: url('../04-projects/03-rojo-studio/branding/fonts/Merriweather%20Light.ttf') format('truetype');
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'RB Merriweather';
+  src: url('../04-projects/03-rojo-studio/branding/fonts/Merriweather-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-display: swap;
+}
+.project-rojo .rojo-branding {
+  --rb-red: #CB0000;
+  --rb-paper: #F2F2F2;
+  --rb-ink: #171717;
+  --rb-display: 'RB Rublena', 'Instrument Sans', sans-serif;
+  --rb-serif: 'RB Merriweather', Georgia, serif;
+  --rb-pad: clamp(24px, 5.3vw, 88px);
+  --rb-gap: clamp(14px, 1.8vw, 30px);
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  margin: clamp(32px, 5vw, 80px) auto;
+  background: var(--rb-paper);
+  color: var(--rb-ink);
+  font-family: var(--rb-serif);
+  font-weight: 300;
+  line-height: 1.6;
+  overflow: hidden;
+  border-radius: 0;
+  text-align: left;
+}
+.project-rojo .rojo-branding *,
+.project-rojo .rojo-branding *::before,
+.project-rojo .rojo-branding *::after { box-sizing: border-box; }
+.project-rojo .rojo-branding :is(h2,h3,h4,p,figure) { margin: 0; padding: 0; }
+.project-rojo .rojo-branding img { display: block; max-width: 100%; height: auto; border-radius: 0; }
+.project-rojo .rb-hero {
+  background: var(--rb-red);
+  color: var(--rb-paper);
+  padding: clamp(24px, 3.2vw, 50px) var(--rb-pad) clamp(20px, 2.5vw, 36px);
+}
+.project-rojo .rb-hero-top,
+.project-rojo .rb-hero-bottom { display: flex; justify-content: space-between; align-items: baseline; gap: 12px 24px; flex-wrap: wrap; }
+.project-rojo .rb-hero-top { font-size: clamp(10px, 1vw, 14px); }
+.project-rojo .rb-logo-stage { display: grid; place-items: center; padding: clamp(36px, 5.5vw, 90px) 0; }
+.project-rojo .rb-logo-stage img { width: min(52%, 640px); height: auto; }
+.project-rojo .rb-hero-bottom { border-top: 1px solid rgba(255,255,255,.55); padding-top: 18px; }
+.project-rojo .rb-hero-bottom h2 { font: 900 clamp(18px, 2.5vw, 38px)/1.08 var(--rb-display); color: inherit; letter-spacing: 0; }
+.project-rojo .rb-hero-bottom p { font-size: clamp(11px, 1.05vw, 16px); color: inherit; }
+.project-rojo .rb-body { padding: clamp(28px, 4vw, 65px) var(--rb-pad); }
+.project-rojo .rb-section { padding: clamp(26px, 3.6vw, 58px) 0; border-top: 1px solid rgba(203,0,0,.42); min-width: 0; }
+.project-rojo .rb-section:first-child { border-top: 0; padding-top: 0; }
+.project-rojo .rb-section:last-child { padding-bottom: 0; }
+.project-rojo .rb-kicker { font: 300 clamp(10px, 1vw, 14px)/1.5 var(--rb-serif); color: var(--rb-red); letter-spacing: .025em; margin-bottom: clamp(17px, 2vw, 30px) !important; }
+.project-rojo .rb-symbol-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: var(--rb-gap); align-items: stretch; }
+.project-rojo .rb-construction { background: white; display: grid; place-items: center; min-width: 0; }
+.project-rojo .rb-construction img { width: 100%; height: auto; }
+.project-rojo .rb-star { background: var(--rb-red); color: var(--rb-paper); display: grid; grid-template-rows: 1fr auto; place-items: center; padding: clamp(14px, 2vw, 30px); gap: 12px; min-width: 0; }
+.project-rojo .rb-star img { width: 56%; max-width: 230px; }
+.project-rojo .rb-star figcaption { justify-self: start; color: inherit; font: 900 clamp(11px, 1.4vw, 21px)/1.1 var(--rb-display); }
+.project-rojo .rb-logo-note { padding-top: clamp(18px, 2vw, 32px); }
+.project-rojo .rb-logo-note h4 { font: 900 clamp(22px, 2.6vw, 42px)/1.1 var(--rb-display); color: var(--rb-red); margin-bottom: 8px; }
+.project-rojo .rb-logo-note p, .project-rojo .rb-type-secondary p { font-size: clamp(13px, 1.2vw, 18px); }
+.project-rojo .rb-type-primary { container-type: inline-size; color: var(--rb-red); padding-bottom: clamp(24px, 3vw, 48px); }
+.project-rojo .rb-type-name { font: 900 clamp(26px, 5.5vw, 86px)/1.08 var(--rb-display); font-size: clamp(24px, 7.1cqw, 86px); letter-spacing: -.015em; overflow-wrap: normal; }
+.project-rojo .rb-alphabet { font: 900 clamp(14px, 2.4vw, 34px)/1.35 var(--rb-display); font-size: clamp(14px, 3cqw, 34px); overflow-wrap: anywhere; margin-top: 16px !important; }
+.project-rojo .rb-type-secondary { border-top: 1px solid rgba(203,0,0,.42); display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); align-items: start; gap: var(--rb-gap); padding-top: clamp(22px, 3vw, 42px); }
+.project-rojo .rb-type-secondary .rb-merri-name { font: 700 clamp(25px, 4.1vw, 62px)/1.15 var(--rb-serif); letter-spacing: -.035em; overflow-wrap: anywhere; }
+.project-rojo .rb-type-secondary .rb-merri-weights { font-size: clamp(19px, 2.2vw, 32px); line-height: 1.3; margin-bottom: 7px; }
+.project-rojo .rb-colour-grid, .project-rojo .rb-app-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: var(--rb-gap); }
+.project-rojo .rb-swatch { display: flex; flex-direction: column; justify-content: space-between; min-height: 115px; aspect-ratio: 1.6; padding: clamp(12px, 1.8vw, 28px); }
+.project-rojo .rb-swatch h4 { font: 900 clamp(19px, 2.6vw, 40px)/1 var(--rb-display); color: inherit; }
+.project-rojo .rb-swatch p { font-size: clamp(10px, 1vw, 15px); color: inherit; }
+.project-rojo .rb-red { background: var(--rb-red); color: var(--rb-paper); }
+.project-rojo .rb-white { background: var(--rb-paper); color: var(--rb-red); border: 1px solid #D7D7D7; }
+.project-rojo .rb-silver { background: linear-gradient(0deg,rgba(0,0,0,.48),transparent 46%,rgba(0,0,0,.25)), url('../04-projects/03-rojo-studio/branding/textures/silver.webp') center 53% / cover; color: white; }
+.project-rojo .rb-app-grid img { width: 100%; aspect-ratio: 1400 / 1738; object-fit: cover; }
+.project-rojo .rb-app-note { margin-top: 14px !important; font-size: clamp(10px, 1vw, 14px); }
+@media (max-width: 700px) {
+  .project-rojo .rojo-branding { --rb-pad: clamp(16px, 5vw, 35px); --rb-gap: 12px; }
+  .project-rojo .rb-logo-stage img { width: min(73%, 420px); }
+  .project-rojo .rb-symbol-grid, .project-rojo .rb-type-secondary { grid-template-columns: minmax(0,1fr); }
+  .project-rojo .rb-star { min-height: 185px; }
+  .project-rojo .rb-star img { width: 40%; max-width: 130px; }
+  .project-rojo .rb-type-name { font-size: clamp(24px, 8.5cqw, 52px); }
+  .project-rojo .rb-colour-grid { gap: 8px; }
+  .project-rojo .rb-swatch { aspect-ratio: auto; min-height: 105px; padding: 10px 8px; }
+  .project-rojo .rb-swatch h4 { font-size: clamp(16px, 4vw, 25px); }
+  .project-rojo .rb-swatch p { font-size: 10px; overflow-wrap: anywhere; }
+  .project-rojo .rb-app-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .project-rojo .rb-app-grid img:last-child { grid-column: 1 / -1; width: 50%; justify-self: center; }
+}
