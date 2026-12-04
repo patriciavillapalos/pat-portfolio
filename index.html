@@ -44,8 +44,33 @@
       <div class="project-column">
 
         <!-- San Miguel Premium Tap -->
-        <a href="projects/san-miguel-premium-tap/" class="project-card card--tap">
+        <div class="project-card card--tap card--coming-soon">
           <img src="03-pages/home/san-miguel-tap-cover.jpg" alt="San Miguel Premium Tap project" class="card-image" loading="eager" fetchpriority="high">
+          <svg width="0" height="0" aria-hidden="true"
+               style="position:absolute">
+            <defs>
+              <filter id="tap-fluted-glass"
+                      x="0%" y="0%" width="100%" height="100%"
+                      color-interpolation-filters="sRGB">
+                <feGaussianBlur in="SourceGraphic"
+                    stdDeviation="4" result="blurred"/>
+                <feImage href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAqAAAAABCAIAAACOgYvwAAAAPElEQVR4nGNoaGhY19BwtaHhfUPDDzB5FSwCBEENDdoNDYINDRxgUhssMqp+VP2o+lH1o+pH1Y+qH/zqATNk8C6cZ+JMAAAAAElFTkSuQmCC"
+                    x="0" y="0" width="100%" height="100%"
+                    preserveAspectRatio="none" result="ribs"/>
+                <feDisplacementMap in="blurred" in2="ribs"
+                    scale="36" xChannelSelector="R"
+                    yChannelSelector="G"/>
+              </filter>
+            </defs>
+          </svg>
+
+          <div class="coming-soon-glass" aria-hidden="true"></div>
+
+          <div class="coming-soon-band" translate="no">
+            <span class="coming-soon-sans">COMING</span>
+            <span class="coming-soon-serif">SOON<span class="coming-soon-accent">_</span></span>
+          </div>
+
           <div class="card-content">
             <div class="card-top">
               <span class="pill" translate="no" notranslate>SAN MIGUEL PREMIUM TAP</span>
@@ -63,7 +88,7 @@
               </div>
             </div>
           </div>
-        </a>
+        </div>
 
         <!-- High Five -->
         <a href="projects/high-five/" class="project-card card--high-five">

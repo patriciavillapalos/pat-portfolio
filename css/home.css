@@ -277,3 +277,110 @@
   pointer-events: none;
 }
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* TEMPORARY — SAN MIGUEL FLUTED GLASS */
+
+.card--coming-soon {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    cursor: default;
+    pointer-events: none;
+}
+
+.card--coming-soon .card-image {
+    filter: blur(5px);
+    filter: url(#tap-fluted-glass);
+    transform: scale(1.04);
+}
+
+.card--coming-soon .arrow-icon {
+    display: none;
+}
+
+.card--coming-soon .card-content {
+    z-index: 3;
+}
+
+.coming-soon-glass {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(0,0,0,0.22) 0%,
+            rgba(255,255,255,0.23) 18%,
+            rgba(255,255,255,0.06) 40%,
+            rgba(0,0,0,0.12) 75%,
+            rgba(0,0,0,0.25) 100%
+        ),
+        linear-gradient(
+            180deg,
+            rgba(0,0,0,0.05) 0%,
+            rgba(0,0,0,0.14) 50%,
+            rgba(0,0,0,0.30) 100%
+        );
+
+    background-size:
+        calc(100% / 42) 100%,
+        100% 100%;
+}
+
+.coming-soon-band {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 90%;
+    transform: translate(-50%, -50%);
+    container-type: inline-size;
+    background: transparent;
+    color: #FFFFFF;
+    text-align: center;
+    white-space: nowrap;
+    z-index: 4;
+    padding: 0;
+}
+
+.coming-soon-sans {
+    font-family: "Instrument Sans", sans-serif;
+    font-size: clamp(18px, 10.5cqw, 76px);
+    font-weight: 700;
+    letter-spacing: -0.045em;
+}
+
+.coming-soon-serif {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: clamp(18px, 10.5cqw, 76px);
+    font-weight: 400;
+    font-style: italic;
+    letter-spacing: -0.045em;
+}
+
+.coming-soon-accent {
+    color: #DA291C;
+    font-family: "Instrument Sans", sans-serif;
+    font-style: normal;
+    font-weight: 700;
+}
+
+
+/* Slightly darker glass for better readability */
+.card--coming-soon .coming-soon-glass {
+    background-color: rgba(0, 0, 0, 0.12);
+}
+
